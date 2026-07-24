@@ -2,7 +2,7 @@
 
 💜 Amante da Tecnologia 💻🖥📲🖱⌨️
 
-📑📨 PJ - Desiree Sovereign LTX (Analista de Licitações e Negócios Públicos em TI 🇧🇷🇺🇸🇵🇹 para CorefyIT)
+📑📨 CEO - Desiree Sovereign LTX 
 
 
 Iniciante em Python 🐍
@@ -20,7 +20,7 @@ Email: code.byjudiedrich@gmail.com
 
 💜 Technology Lover 💻🖥📲🖱⌨️
 
-📑📨 PJ - Desiree Sovereign LTX (Tenders and Public Business Analyst in IT 🇧🇷🇺🇸🇵🇹 for CorefyIT)
+📑📨 CEO - Desiree Sovereign LTX 
 
 Beginner in Python 🐍 Passionate about Excel 📈 Future Data Analyst 📊
 
